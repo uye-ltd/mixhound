@@ -73,7 +73,7 @@ module-name = "mixhound"
 module-root = "src"
 
 [tool.uv.sources]
-uyedig = { git = "https://github.com/uye-ltd/uyedig", tag = "v0.10.0" }
+uyedig = { git = "https://github.com/uye-ltd/uyedig", tag = "v0.11.1" }
 
 
 # PYTEST -----------------------------------------------------------------------
